@@ -1,5 +1,5 @@
 ```
-#EXTM3U name="北京联通IPTV(RTP)” 
+#EXTM3U name="北京联通IPTV(RTP)"
 #EXTINF:-1,CCTV-1高清(1) 
 rtp://239.2.1.129:8000 
 #EXTINF:-1,CCTV-2高清(2) 
